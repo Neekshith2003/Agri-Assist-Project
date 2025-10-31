@@ -36,8 +36,8 @@ Welcome to Agri-Assist Project, an innovative agricultural application designed 
 Create a `.env` file in the backend directory with the following variables:
 
 ```
-MONGO_URI=mongodb://localhost:27017/agriassist
-PORT=5001
+MONGO_URI=mongodb:
+PORT=
 JWT_SECRET=your_jwt_secret
 JWT_EXPIRES=7d
 NODE_ENV=development
@@ -58,89 +58,38 @@ CLOUDINARY_API_SECRET=your_api_secret
 ### Farmer Section
 
 #### Home Page
-![Screenshot (1894)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/2526c974-25ee-403e-aba9-c83442c1243d)
+<img width="1661" height="1020" alt="Screenshot 2025-05-19 214745" src="https://github.com/user-attachments/assets/9073cc2b-ec59-4f7f-b02c-ac0e1c535c24" />
 
 #### Sign Up Page
-![Screenshot (1893)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/e0dcca88-21db-4916-8cc0-d9b4bcfb6ea1)
+<img width="1633" height="923" alt="n6mklbsf" src="https://github.com/user-attachments/assets/486f0c44-0cc9-4438-a10a-243c60e753d5" />
+
 
 #### Login Page
-![Screenshot (1895)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/a1042ebb-eb06-47df-a36c-49910d763e1e)
+<img width="1222" height="785" alt="qt1sw5td" src="https://github.com/user-attachments/assets/2afb5b38-f230-4dfb-afd0-e46e76e8bd1c" />
 
 ####  Farmer Feature Section
-![Screenshot (1897)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/e923469f-d228-4374-b191-b29c288399ee)
+<img width="1372" height="908" alt="Screenshot 2025-05-19 221137" src="https://github.com/user-attachments/assets/eae38a73-78e3-4656-99bd-6eb323ec3efa" />
+
 
 ####  Crop Related Issues Section
-![Screenshot (1898)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/9b3f2e2c-7039-4906-8a3e-051a0df01119)
+<img width="1664" height="741" alt="Screenshot 2025-05-19 221401" src="https://github.com/user-attachments/assets/28cd303e-6302-4ce6-a16d-f9d48f3616d7" />
+
 
 ####  Plant Disease Prediction
-![Screenshot (1899)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/19a32773-de18-4390-b85f-875c457d6d9a)
+<img width="1456" height="964" alt="Screenshot 2025-05-19 223332" src="https://github.com/user-attachments/assets/65587a2e-d7c5-4abc-8c78-c04d877d29ec" />
+
 
 ####  Plant Disease Prediction Input
-![Screenshot (1900)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/977d317a-4402-4c12-9319-f442bbd8c388)
-
-####  Plant Disease Prediction Output-1
-![Screenshot (1901)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/2b129b3a-7785-468d-a6ca-64e64a7df2b1)
-
-#### Plant Disease Prediction Output-2
-![Screenshot (1902)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/9bc30fc1-dd76-4974-89fb-1cfc0088a987)
-
-#### Crop Prediction Section
-![Screenshot (1903)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/12e06f1f-48e4-4fd2-9105-338137cab430)
-
-#### Crop Prediction Section Input
-![Screenshot (1904)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/b3c40a77-3bd2-4d0e-9274-6e14449dbf56)
-
-#### Crop Prediction Output
-![Screenshot (1905)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/b043bfa5-b1d9-4285-9669-4d5a3c5fe994)
-
-#### Farmer's Yeild Marketing Section-1
-![Screenshot (1906)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/40ff6e08-e110-45e9-9454-53ccda5d8a0e)
-
-#### Farmer's Yeild Marketing Section-2
-![Screenshot (1907)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/faeff9ed-a2cb-4d16-b622-d78b09b9014c)
-
-#### Posting New Item-1
-![Screenshot (1908)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/7cdccbba-304e-4df0-889b-fd33ca15f8b7)
-
-#### Posted Item Acknowledgement
-![Screenshot (1909)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/6762f69c-adef-41b0-aa87-1ef86bfbeb89)
-
-#### New Item Posted Successfully
-![Screenshot (1910)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/8c44c682-9686-486f-b533-080eeae2092b)
-
-#### Deleting Item
-![Screenshot (1911)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/7c1c2c09-8fa4-40ba-81ea-e32c8222c766)
-
-#### Item Deleted Successfully
-![Screenshot (1912)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/ab5caded-b232-4a66-91ef-504f481600dc)
+<img width="1456" height="964" alt="Screenshot 2025-05-19 223332" src="https://github.com/user-attachments/assets/a2ecf777-e70c-4349-8100-22ba055c0223" />
 
 
-#### Normal User Section 
 
-#### User's Feature Section
-![Screenshot (1915)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/e7eab3b2-14c2-4f13-968e-0a173d9a8441)
+<img width="1340" height="1021" alt="Screenshot 2025-05-19 230928" src="https://github.com/user-attachments/assets/f2e78dfa-2ea1-4e89-a988-19769362e2d0" />
 
-#### User's Yeild Marketing Section
-![Screenshot (1916)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/df9b5acb-5c3e-4171-833e-f0de7361a10a)
+<img width="1322" height="910" alt="Screenshot 2025-05-19 231059" src="https://github.com/user-attachments/assets/89222453-c122-46b6-b69f-034d0f05e0a0" />
 
-#### Adding an item to cart
-![Screenshot (1917)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/2a32b988-af84-46ac-a09f-c9a30e1fcd08)
+<img width="1222" height="798" alt="nvwoingk" src="https://github.com/user-attachments/assets/16026c7a-3c7a-4111-b169-52bc60eee91d" />
 
-#### Acknowledgement for addition of an item
-![Screenshot (1918)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/5c1202f7-a55f-49b7-946b-5d085d1e0b1c)
-
-#### Contact Us Section 
-![Screenshot (1913)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/30a8c222-2708-4986-a5b4-b821d017f97f)
-
-#### Contact Us Form Sended Acknowledgement
-![Screenshot (1918)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/f0cdb0b9-2a4a-4c30-a72d-cc15861dfebd)
-
-#### Mail response
-![Screenshot (1919)](https://github.com/MohdSaif-1807/Agri-Assist-Project/assets/113005309/0f1b6705-4851-4de4-93a8-1694ac6a54bc)
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
 
 
 
