@@ -79,8 +79,8 @@ CLOUDINARY_API_SECRET=your_api_secret
 <img width="1456" height="964" alt="Screenshot 2025-05-19 223332" src="https://github.com/user-attachments/assets/65587a2e-d7c5-4abc-8c78-c04d877d29ec" />
 
 
-####  Plant Disease Prediction Input
-<img width="1456" height="964" alt="Screenshot 2025-05-19 223332" src="https://github.com/user-attachments/assets/a2ecf777-e70c-4349-8100-22ba055c0223" />
+####  Plant Disease Prediction output
+<img width="1222" height="798" alt="nvwoingk" src="https://github.com/user-attachments/assets/33d590ad-a765-48a0-b4f1-e67d2d4b17e8" />
 
 
 
